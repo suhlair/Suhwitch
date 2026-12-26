@@ -20,7 +20,7 @@ Vencord lets plugins change Discord's code as it loads. This plugin swaps the 5 
 - **Discord does not allow client mods.** Vencord is one, so using this could get your accounts warned or banned. Use it at your own risk.
 - **You may have to log in again one day.** If a Discord update breaks this plugin, or you turn it off or remove Vencord, Discord goes back to its limit of 5. It can then forget the extra accounts. The accounts themselves are fine, but make sure you know the passwords.
 - **Never share your Discord token,** and don't install copies of this plugin from anywhere you don't trust.
-- **I personally use this all the time on my main account and have never been banned or anything for it though, I dont think discord actually bans for stuff like this.
+- I personally use this all the time on my main account and have never been banned or anything for it though, I dont think discord actually bans for stuff like this.
 ## Your login tokens
 
 The plugin never reads, saves or sends your tokens, and it makes no internet requests. Discord keeps storing your logins itself, the same way it always does. The plugin only changes the number 5 in Discord's code. It is one short file, `index.ts`, so you can check.
